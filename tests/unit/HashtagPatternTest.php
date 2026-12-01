@@ -188,12 +188,10 @@ class HashtagPatternTest extends TestCase
     public static function mentionShapes(): array
     {
         return [
-            'post mention'  => ['thanks @"kamildev"#p1233 for that', 'POSTMENTION'],
+            'post mention' => ['thanks @"kamildev"#p1233 for that', 'POSTMENTION'],
             'group mention' => ['ping @"Moderators"#g45 please', 'GROUPMENTION'],
         ];
     }
-
-
 
     /**
      * A formatter carrying flarum/mentions' POSTMENTION and GROUPMENTION
