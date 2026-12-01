@@ -50,8 +50,8 @@ class HashtagFeedTest extends TestCase
             Discussion::class => $discussions,
             Post::class => $posts,
             'hashtags' => [
-                ['id' => 1, 'name' => 'GameDay', 'name_key' => 'gameday', ],
-                ['id' => 2, 'name' => 'secret', 'name_key' => 'secret', ],
+                ['id' => 1, 'name' => 'GameDay', 'name_key' => 'gameday'],
+                ['id' => 2, 'name' => 'secret', 'name_key' => 'secret'],
             ],
             'post_hashtag' => $pivot,
         ]);

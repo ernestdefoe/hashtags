@@ -36,8 +36,7 @@ class PruneCommand extends AbstractCommand
     public function __construct(
         protected ConnectionInterface $db,
         protected LoggerInterface $logger
-    )
-    {
+    ) {
         parent::__construct();
     }
 
