@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Hashtags\Tests\integration\api;
+namespace ErnestDefoe\Hashtags\Tests\integration\api;
 
 use Carbon\Carbon;
 use Flarum\Discussion\Discussion;
@@ -103,7 +103,7 @@ class PruneCommandTest extends ConsoleTestCase
             }
         });
 
-        $this->app()->getContainer()->make(\Ernestdefoe\Hashtags\Hashtag\HashtagSyncer::class)
+        $this->app()->getContainer()->make(\ErnestDefoe\Hashtags\Hashtag\HashtagSyncer::class)
             ->sync(\Flarum\Post\CommentPost::query()->findOrFail(2));
 
         $this->assertSame(2, $inserts, 'the sync tried once, hit the foreign key, and ran again');

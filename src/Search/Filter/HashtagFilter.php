@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Hashtags\Search\Filter;
+namespace ErnestDefoe\Hashtags\Search\Filter;
 
-use Ernestdefoe\Hashtags\Model\Hashtag;
+use ErnestDefoe\Hashtags\Model\Hashtag;
 use Flarum\Post\Post;
 use Flarum\Search\Database\DatabaseSearchState;
 use Flarum\Search\Filter\FilterInterface;

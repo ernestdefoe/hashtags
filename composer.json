@@ -25,8 +25,9 @@
     },
     "autoload": {
         "psr-4": {
-            "Ernestdefoe\\Hashtags\\": "src/"
-        }
+            "ErnestDefoe\\Hashtags\\": "src/"
+        },
+        "files": ["compat.php"]
     },
     "extra": {
         "flarum-extension": {
@@ -69,7 +70,7 @@
     },
     "autoload-dev": {
         "psr-4": {
-            "Ernestdefoe\\Hashtags\\Tests\\": "tests/"
+            "ErnestDefoe\\Hashtags\\Tests\\": "tests/"
         }
     },
     "scripts": {

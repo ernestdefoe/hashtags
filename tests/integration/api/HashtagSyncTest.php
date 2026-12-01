@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Hashtags\Tests\integration\api;
+namespace ErnestDefoe\Hashtags\Tests\integration\api;
 
 use Carbon\Carbon;
-use Ernestdefoe\Hashtags\Hashtag\HashtagSyncer;
+use ErnestDefoe\Hashtags\Hashtag\HashtagSyncer;
 use Flarum\Discussion\Discussion;
 use Flarum\Post\CommentPost;
 use Flarum\Post\Post;

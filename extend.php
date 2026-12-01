@@ -1,15 +1,15 @@
 <?php
 
-use Ernestdefoe\Hashtags\Api\Resource\HashtagResource;
-use Ernestdefoe\Hashtags\Console\PruneCommand;
-use Ernestdefoe\Hashtags\Console\ReindexCommand;
-use Ernestdefoe\Hashtags\Formatter\ConfigureHashtags;
-use Ernestdefoe\Hashtags\Listener\SyncHashtagsOnPostSave;
-use Ernestdefoe\Hashtags\Model\Hashtag;
-use Ernestdefoe\Hashtags\Search\Filter\HashtagFilter;
-use Ernestdefoe\Hashtags\Search\FulltextFilter;
-use Ernestdefoe\Hashtags\Search\HashtagSearcher;
-use Ernestdefoe\Hashtags\Settings\PerPage;
+use ErnestDefoe\Hashtags\Api\Resource\HashtagResource;
+use ErnestDefoe\Hashtags\Console\PruneCommand;
+use ErnestDefoe\Hashtags\Console\ReindexCommand;
+use ErnestDefoe\Hashtags\Formatter\ConfigureHashtags;
+use ErnestDefoe\Hashtags\Listener\SyncHashtagsOnPostSave;
+use ErnestDefoe\Hashtags\Model\Hashtag;
+use ErnestDefoe\Hashtags\Search\Filter\HashtagFilter;
+use ErnestDefoe\Hashtags\Search\FulltextFilter;
+use ErnestDefoe\Hashtags\Search\HashtagSearcher;
+use ErnestDefoe\Hashtags\Settings\PerPage;
 use Flarum\Discussion\Search\DiscussionSearcher;
 use Flarum\Extend;
 use Flarum\Post\Event\Hidden;

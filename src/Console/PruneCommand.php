@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Hashtags\Console;
+namespace ErnestDefoe\Hashtags\Console;
 
 use Carbon\Carbon;
-use Ernestdefoe\Hashtags\Hashtag\HashtagSyncer;
-use Ernestdefoe\Hashtags\Model\Hashtag;
+use ErnestDefoe\Hashtags\Hashtag\HashtagSyncer;
+use ErnestDefoe\Hashtags\Model\Hashtag;
 use Flarum\Console\AbstractCommand;
 use Illuminate\Database\ConnectionInterface;
 use Illuminate\Database\Query\Builder;

@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Hashtags\Console;
+namespace ErnestDefoe\Hashtags\Console;
 
-use Ernestdefoe\Hashtags\Formatter\ConfigureHashtags;
-use Ernestdefoe\Hashtags\Hashtag\HashtagSyncer;
+use ErnestDefoe\Hashtags\Formatter\ConfigureHashtags;
+use ErnestDefoe\Hashtags\Hashtag\HashtagSyncer;
 use Flarum\Console\AbstractCommand;
 use Flarum\Formatter\Formatter;
 use Flarum\Post\CommentPost;

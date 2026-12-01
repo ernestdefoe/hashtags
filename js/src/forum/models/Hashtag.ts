@@ -1,7 +1,7 @@
 import Model from 'flarum/common/Model';
 
 /**
- * Mirrors Ernestdefoe\Hashtags\Api\Resource\HashtagResource.
+ * Mirrors ErnestDefoe\Hashtags\Api\Resource\HashtagResource.
  *
  * `name` is the display casing (as first written by whoever used it first);
  * `nameKey` is the case-folded form the routes and filters match on. Anything

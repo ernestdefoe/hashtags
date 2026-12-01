@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Hashtags\Tests\integration;
+namespace ErnestDefoe\Hashtags\Tests\integration;
 
 use Carbon\Carbon;
 use Flarum\Discussion\Discussion;

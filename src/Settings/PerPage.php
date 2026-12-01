@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Hashtags\Settings;
+namespace ErnestDefoe\Hashtags\Settings;
 
 /**
  * How many hashtags the /hashtags page asks for — an admin setting.

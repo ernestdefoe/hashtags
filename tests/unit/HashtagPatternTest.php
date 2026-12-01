@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Hashtags\Tests\unit;
+namespace ErnestDefoe\Hashtags\Tests\unit;
 
-use Ernestdefoe\Hashtags\Formatter\ConfigureHashtags;
+use ErnestDefoe\Hashtags\Formatter\ConfigureHashtags;
 use PHPUnit\Framework\Attributes\DataProvider;
 use PHPUnit\Framework\TestCase;
 use s9e\TextFormatter\Configurator;

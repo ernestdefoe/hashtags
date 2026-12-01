@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Hashtags\Tests\unit;
+namespace ErnestDefoe\Hashtags\Tests\unit;
 
-use Ernestdefoe\Hashtags\Formatter\ConfigureHashtags;
-use Ernestdefoe\Hashtags\Hashtag\HashtagSyncer;
-use Ernestdefoe\Hashtags\Model\Hashtag;
+use ErnestDefoe\Hashtags\Formatter\ConfigureHashtags;
+use ErnestDefoe\Hashtags\Hashtag\HashtagSyncer;
+use ErnestDefoe\Hashtags\Model\Hashtag;
 use PHPUnit\Framework\TestCase;
 
 /**

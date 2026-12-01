@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Hashtags\Model;
+namespace ErnestDefoe\Hashtags\Model;
 
 use Flarum\Database\AbstractModel;
 

@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Hashtags\Tests\integration\api;
+namespace ErnestDefoe\Hashtags\Tests\integration\api;
 
 use Carbon\Carbon;
-use Ernestdefoe\Hashtags\Tests\integration\SeedsHashtagUse;
+use ErnestDefoe\Hashtags\Tests\integration\SeedsHashtagUse;
 use Flarum\Testing\integration\RetrievesAuthorizedUsers;
 use Flarum\Testing\integration\TestCase;
 use Flarum\User\User;

@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Hashtags\Search;
+namespace ErnestDefoe\Hashtags\Search;
 
 use Flarum\Post\Post;
 use Flarum\User\User;

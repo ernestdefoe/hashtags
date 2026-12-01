@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Hashtags\Tests\integration\api;
+namespace ErnestDefoe\Hashtags\Tests\integration\api;
 
 use Flarum\Testing\integration\TestCase;
 use Illuminate\Database\Schema\Blueprint;

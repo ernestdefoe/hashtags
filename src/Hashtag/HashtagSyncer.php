@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Hashtags\Hashtag;
+namespace ErnestDefoe\Hashtags\Hashtag;
 
-use Ernestdefoe\Hashtags\Formatter\ConfigureHashtags;
-use Ernestdefoe\Hashtags\Model\Hashtag;
+use ErnestDefoe\Hashtags\Formatter\ConfigureHashtags;
+use ErnestDefoe\Hashtags\Model\Hashtag;
 use Flarum\Post\CommentPost;
 use Flarum\Post\Post;
 use Illuminate\Database\ConnectionInterface;

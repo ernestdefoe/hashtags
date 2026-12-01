@@ -1,10 +1,10 @@
 <?php
 
-namespace Ernestdefoe\Hashtags\Api\Resource;
+namespace ErnestDefoe\Hashtags\Api\Resource;
 
-use Ernestdefoe\Hashtags\Model\Hashtag;
-use Ernestdefoe\Hashtags\Search\VisibleUsage;
-use Ernestdefoe\Hashtags\Settings\PerPage;
+use ErnestDefoe\Hashtags\Model\Hashtag;
+use ErnestDefoe\Hashtags\Search\VisibleUsage;
+use ErnestDefoe\Hashtags\Settings\PerPage;
 use Flarum\Api\Endpoint;
 use Flarum\Api\Resource\AbstractDatabaseResource;
 use Flarum\Api\Schema;

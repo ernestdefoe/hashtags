@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Hashtags\Job;
+namespace ErnestDefoe\Hashtags\Job;
 
-use Ernestdefoe\Hashtags\Hashtag\HashtagSyncer;
+use ErnestDefoe\Hashtags\Hashtag\HashtagSyncer;
 use Flarum\Post\Post;
 use Flarum\Queue\AbstractJob;
 

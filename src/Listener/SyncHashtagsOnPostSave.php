@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Hashtags\Listener;
+namespace ErnestDefoe\Hashtags\Listener;
 
-use Ernestdefoe\Hashtags\Job\SyncHashtagsJob;
+use ErnestDefoe\Hashtags\Job\SyncHashtagsJob;
 use Flarum\Post\Event\Hidden;
 use Flarum\Post\Event\Posted;
 use Flarum\Post\Event\Restored;

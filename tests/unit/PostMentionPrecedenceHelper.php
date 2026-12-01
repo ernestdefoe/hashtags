@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Hashtags\Tests\unit;
+namespace ErnestDefoe\Hashtags\Tests\unit;
 
 use s9e\TextFormatter\Parser\Tag as FormatterTag;
 

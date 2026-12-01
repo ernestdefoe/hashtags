@@ -1,8 +1,8 @@
 <?php
 
-namespace Ernestdefoe\Hashtags\Formatter;
+namespace ErnestDefoe\Hashtags\Formatter;
 
-use Ernestdefoe\Hashtags\Model\Hashtag;
+use ErnestDefoe\Hashtags\Model\Hashtag;
 use Flarum\Http\UrlGenerator;
 use s9e\TextFormatter\Configurator;
 use s9e\TextFormatter\Configurator\Items\Tag;
