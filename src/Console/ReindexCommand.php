@@ -82,6 +82,14 @@ class ReindexCommand extends AbstractCommand
 
         CommentPost::query()
             /**
+             * Comments only. CommentPost::query() is NOT limited to its own
+             * type: Post::newFromBuilder() hydrates each row as the class its
+             * `type` names, so a "discussion renamed" post whose title has a
+             * `#` came back with its JSON content as an array and crashed the
+             * run in preg_match() (Subarist, ~81,000 posts in, 2026-10-12).
+             */
+            ->where('type', CommentPost::$type)
+            /**
              * Cheap pre-filter. Posts with no `#` anywhere in their stored XML
              * cannot contain a hashtag, and skipping them in SQL avoids
              * unparsing the entire post table. Posts that already have rows

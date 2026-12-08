@@ -107,4 +107,38 @@ class ReindexCommandTest extends ConsoleTestCase
         $this->assertSame(0, $db->table('post_hashtag')->where('hashtag_id', $id)->count(), 'the stray hashtag must lose its row');
         $this->assertSame(404, $this->send($this->request('GET', '/api/hashtags/p1233'))->getStatusCode(), 'and leave the list');
     }
+
+    /**
+     * Regression: `--dry-run` crashed about 81,000 posts into a PostgreSQL
+     * forum with "preg_match(): Argument #2 ($subject) must be of type string,
+     * array given".
+     *
+     * CommentPost::query() is not limited to comments: Post::newFromBuilder()
+     * hydrates each row as the class its `type` names. A "discussion renamed"
+     * post stores its old and new titles as JSON, so one whose title has a `#`
+     * passed the `content LIKE '%#%'` pre-filter and came back with an ARRAY
+     * as its content. Reported by Subarist on Discuss, 2026-10-12.
+     */
+    #[Test]
+    public function it_skips_event_posts_whose_content_is_not_text(): void
+    {
+        $formatter = $this->app()->getContainer()->make(Formatter::class);
+        $db = $this->database();
+
+        $db->table('posts')->insert([
+            ['id' => 20, 'discussion_id' => 1, 'number' => 20, 'created_at' => Carbon::now(), 'user_id' => 1, 'type' => 'discussionRenamed', 'content' => json_encode(['Game day', 'Game day #1 thread'])],
+            ['id' => 21, 'discussion_id' => 1, 'number' => 21, 'created_at' => Carbon::now(), 'user_id' => 1, 'type' => 'comment', 'content' => '<t>Old #legacy</t>'],
+        ]);
+
+        foreach ([['--dry-run' => true], []] as $options) {
+            $output = $this->runCommand(['command' => 'hashtags:reindex'] + $options);
+
+            $this->assertStringNotContainsString('preg_match', $output);
+            $this->assertStringContainsString('1 posts', $output, 'only the comment is scanned: '.$output);
+        }
+
+        $this->assertSame(json_encode(['Game day', 'Game day #1 thread']), $db->table('posts')->where('id', 20)->value('content'), 'the event post is left alone');
+        $this->assertSame(0, $db->table('post_hashtag')->where('post_id', 20)->count());
+        $this->assertSame(1, $db->table('post_hashtag')->where('post_id', 21)->count());
+    }
 }
